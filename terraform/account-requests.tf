@@ -18,7 +18,7 @@ module "account_request_01" {
     "ABC:Vended"      = "true"
     "ABC:DivCode"     = "102"
     "ABC:BUCode"      = "ABC003"
-    "ABC:Project"     = "123456"
+    "ABC:Project"     = "12345678"
   }
 
   change_management_parameters = {
